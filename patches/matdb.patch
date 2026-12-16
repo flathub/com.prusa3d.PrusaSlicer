@@ -7,8 +7,8 @@ index abb06f7eef..5433f6acdb 100644
  
  ExternalProject_Add(dep_matdb
 -    URL https://slicer-assets.prusa3d.com/matdb.zip
-+    URL https://slicer-assets.prusa3d.com/versions/59a5e447865311b091e9bd0a7fcbe29c35811e24665767264b0cf076205d460a/matdb.zip
-+    URL_HASH SHA256=59a5e447865311b091e9bd0a7fcbe29c35811e24665767264b0cf076205d460a
++    URL https://slicer-assets.prusa3d.com/versions/fa50dabd7db3809ee498f30628baa2c78713b2df56575c9a41afa0c84133e9be/matdb.zip
++    URL_HASH SHA256=fa50dabd7db3809ee498f30628baa2c78713b2df56575c9a41afa0c84133e9be
 +
      DOWNLOAD_DIR ${_matdb_download_dir}
  
